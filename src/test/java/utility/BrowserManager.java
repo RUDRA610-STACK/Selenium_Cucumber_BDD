@@ -10,6 +10,7 @@ public class BrowserManager {
 	public WebDriver openBrowser() {
 		WebDriverManager.chromedriver().setup();
 		driver=new ChromeDriver();
+		driver.manage().window().maximize();
 		return driver;
 	}
 	public void closeBrowser() {
