@@ -8,7 +8,9 @@ import io.cucumber.junit.CucumberOptions;
 @SuppressWarnings("deprecation")
 @RunWith(Cucumber.class)
 @CucumberOptions(features="src/test/resources/Features", glue={"stepdefinitions", "utility"},
-plugin= {"pretty", "html:target/reports/report.html", "json:target/reports/report1.json"})
+//tags= "@alphabet",
+plugin= {"pretty", "html:target/reports/report.html", "json:target/reports/report1.json"}
+)
 public class TestRunner {
 
 }
